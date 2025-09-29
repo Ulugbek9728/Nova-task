@@ -1,21 +1,14 @@
 import { configureStore, combineReducers } from "@reduxjs/toolkit";
-import {
-    persistStore,
-    persistReducer,
-    FLUSH,
-    REHYDRATE,
-    PAUSE,
-    PERSIST,
-    PURGE,
-    REGISTER,
-} from 'redux-persist';
+import {persistStore, persistReducer, FLUSH, REHYDRATE, PAUSE, PERSIST, PURGE, REGISTER,} from 'redux-persist';
 import storage from 'redux-persist/lib/storage';
 
 import Karzinka from "./karzinka.jsx";
 import User from "./User.jsx";
+import ProductItem from "./ProductItem.jsx";
 const rootReducer = combineReducers( {
-    app: Karzinka,
-    User:User
+    karzinka: Karzinka,
+    User:User,
+    ProductItem:ProductItem
 
 });
 const persistConfig = {

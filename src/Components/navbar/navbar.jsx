@@ -4,6 +4,8 @@ import {useTranslation} from "react-i18next";
 import "./navbar.scss"
 import UserAvatar from "./UserAvatar.jsx";
 import {useSelector} from "react-redux";
+import logo from "../../../public/logo.png"
+
 
 
 function Navbar() {
@@ -27,7 +29,7 @@ function Navbar() {
             <div className={`container flex flex-wrap justify-between items-center mx-auto px-5`}>
                 <div className="flex items-center gap-3">
                     <NavLink to="/" className="flex items-center space-x-3 rtl:space-x-reverse">
-                        <img src="./logo.png" className="h-14" alt="Flowbite Logo"/>
+                        <img src={logo} className="h-14" alt=" Logo"/>
                         <span className={`self-center font-semibold whitespace-nowrap text-white`}>Market Name</span>
                     </NavLink>
                     {menuItems.map(item => (
@@ -39,7 +41,9 @@ function Navbar() {
 
                 <div className="flex items-center space-x-6 rtl:space-x-reverse">
                     {
-                        value?.role ? <UserAvatar/> : <Link className="text-white" to="/login">Kirish</Link>
+                        value?.role ?
+                            <UserAvatar/> :
+                            <Link className="text-white" to="/login">Kirish</Link>
                     }
                     <LanguageSwitcher/>
                 </div>

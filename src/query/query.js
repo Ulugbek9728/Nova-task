@@ -10,3 +10,6 @@ export const SignUpQuery = (value) => {
 export const getProducts = (value) => {
     return domen.get(`/products`,value).then(res => res.data);
 }
+export const getProductSearc = (value) => {
+    return domen.get(`/products/search`,value).then(res => res.data);
+}

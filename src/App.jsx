@@ -7,7 +7,7 @@ import ProductsList from "./Components/products/ProductsList.jsx";
 function App() {
 
     return (
-        <div className={`App dark:bg-darkBlue bg-blue-50 relative pb-20`}>
+        <div className="bg-blue-50">
             <Navbar/>
             <ProductsList/>
             <Footer/>

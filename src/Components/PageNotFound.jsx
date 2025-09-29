@@ -6,7 +6,7 @@ function PageNotFound() {
     return (
         <div>
             <Navbar/>
-            <div style={{height:"82vh"}} className=" w-full bg-blue-50 pt-20">
+            <div style={{height:"86vh"}} className=" w-full bg-blue-50 pt-20">
                 <img className='mx-auto w-96' src={img} alt=""/>
             </div>
             <Footer/>
